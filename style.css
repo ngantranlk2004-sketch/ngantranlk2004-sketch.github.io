@@ -79,3 +79,15 @@ dialog{border:0;padding:16px;background:#fff;border-radius:4px;width:min(1300px,
 .band .meters dd span:last-child,.band .listing h2,.band .rd{color:#3F5048}
 @media(max-width:900px){.d1{width:210px;height:330px;opacity:.4}.d2{width:220px;height:270px;opacity:.4}.d4{opacity:.25}}
 @media(max-width:680px){.band{padding-block:60px 190px}.d1,.d2{opacity:.75}.d1{height:300px;width:190px;left:-50px}.d2{height:240px;right:-60px}}
+/*green*/
+:root{--paper:#E4F0E9;--sage:#A8C6B6;--soft:#43554D}
+main{position:relative;isolation:isolate;overflow-x:clip}
+main::before,main::after{content:'';position:absolute;z-index:-1;top:0;bottom:0;width:460px;pointer-events:none;opacity:.28;background:url(images/lotus-bg-left.webp) 0 0/460px auto repeat-y}
+main::before{left:0}
+main::after{right:0;background-image:url(images/lotus-bg-right.webp)}
+.band{background:#D3E6DB}
+.contact.contact{background:#C9DFD2}
+.contact.contact dt{color:var(--soft)}
+.body .rules{background:#FBEFF2}
+@media(max-width:900px){main::before,main::after{width:300px;background-size:300px auto;opacity:.2}}
+@media(max-width:680px){main::before,main::after{width:230px;background-size:230px auto;opacity:.18}}
