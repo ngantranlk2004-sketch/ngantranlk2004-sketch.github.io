@@ -91,3 +91,22 @@ main::after{right:0;background-image:url(images/lotus-bg-right.webp)}
 .body .rules{background:#FBEFF2}
 @media(max-width:900px){main::before,main::after{width:300px;background-size:300px auto;opacity:.2}}
 @media(max-width:680px){main::before,main::after{width:230px;background-size:230px auto;opacity:.18}}
+/*water*/
+:root{--paper:#EBF5EF;--deep:#D3E7DB;--deepest:#BFDACB}
+.light{--c:var(--paper)}.deep{--c:var(--deep)}.deepest{--c:var(--deepest)}
+.band{--c:var(--deep);isolation:auto;background:none}
+.contact.contact{--c:var(--deepest);position:relative;background:none;overflow:hidden}
+.sec{position:relative;border-top:0}
+.sec::before,.band::before,.contact::before{content:'';position:absolute;z-index:-2;top:0;bottom:0;left:calc(50% - 50vw);width:100vw;background:var(--c)}
+.wave{position:relative;z-index:-2;height:72px;margin:-72px 0 -1px;pointer-events:none}
+.wave::before,.wave::after{content:'';position:absolute;inset:0 -400px;background:var(--c);-webkit-mask:var(--w) 0 0/720px 100% repeat-x;mask:var(--w) 0 0/720px 100% repeat-x;--w:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 72' preserveAspectRatio='none'%3E%3Cpath d='M0 40C120 14 240 14 360 40S600 66 720 40V72H0Z'/%3E%3C/svg%3E")}
+.wave::before{opacity:.5;top:-20px;-webkit-mask-position:260px 0;mask-position:260px 0}
+.wave i{position:absolute;z-index:1;top:-2px;width:104px;height:64px;background:url(images/lily-pad.webp) center/contain no-repeat;opacity:.85}
+@media(max-width:680px){.band{padding-block:56px 72px}.wave{height:44px;margin-top:-44px}.wave::before{top:-12px}.wave::before,.wave::after{-webkit-mask-size:420px 100%;mask-size:420px 100%}.wave i{width:62px;height:38px;top:0}.sec{padding-bottom:88px}.hero{padding-bottom:84px}}
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
+.wave::before,.wave::after,.wave i{animation:drift linear both;animation-timeline:--water}
+.wave{view-timeline:--water block}
+.wave::before{--d:-190px}.wave::after{--d:150px}.wave i{--d:90px;animation-name:float}
+@keyframes drift{from{transform:translateX(calc(var(--d)*-1))}to{transform:translateX(var(--d))}}
+@keyframes float{from{transform:translateX(calc(var(--d)*-1)) rotate(-5deg)}50%{transform:translate(0,5px) rotate(3deg)}to{transform:translateX(var(--d)) rotate(-4deg)}}
+}}
