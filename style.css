@@ -67,3 +67,15 @@ dialog{border:0;padding:16px;background:#fff;border-radius:4px;width:min(1300px,
 @media(max-width:900px){.sec{grid-template-columns:minmax(0,1fr)}.sec>header{position:static}.hero{grid-template-columns:minmax(0,1fr) 220px;gap:32px}}
 @media(max-width:680px){th,td{padding-inline:6px;font-size:.92rem}.bar .wrap{flex-direction:column;align-items:flex-start;gap:0;padding-top:10px}.bar nav{width:100%;gap:18px}html{scroll-padding-top:104px}.hero,.listing,.jobs,.split,.pair,.tools article,.body .rules{grid-template-columns:minmax(0,1fr)}.portrait{width:220px;grid-row:1}.stages li{grid-template-columns:110px 1fr;gap:16px}.contact .wrap{grid-template-columns:1fr}.contact .wrap>div{padding-bottom:0}.lotus{width:170px;justify-self:end}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.band{position:relative;isolation:isolate;overflow:hidden;background:#DDEBE3;padding-block:clamp(56px,8vw,104px)}
+.band .listing{background:none;padding:0;margin:0 auto;max-width:940px}
+.nb{white-space:nowrap}
+.band+.sec{border-top:0}
+.deco{position:absolute;z-index:-1;pointer-events:none;background:center/contain no-repeat}
+.d1{background-image:url(images/lotus.webp);width:300px;height:470px;left:-105px;bottom:-110px;opacity:.75;-webkit-mask:linear-gradient(90deg,#000 25%,transparent 88%);mask:linear-gradient(90deg,#000 25%,transparent 88%)}
+.d2{background-image:url(images/lotus-bud.webp);width:330px;height:400px;right:-85px;bottom:-70px;opacity:.7;-webkit-mask:linear-gradient(270deg,#000 25%,transparent 88%);mask:linear-gradient(270deg,#000 25%,transparent 88%)}
+.d4{background-image:url(images/lily-pads.webp);width:360px;height:400px;left:24%;bottom:-190px;opacity:.4;-webkit-mask:linear-gradient(0deg,#000 30%,transparent 95%);mask:linear-gradient(0deg,#000 30%,transparent 95%)}
+.band .meters dd span:last-child,.band .listing h2,.band .rd{color:#3F5048}
+@media(max-width:900px){.d1{width:210px;height:330px;opacity:.4}.d2{width:220px;height:270px;opacity:.4}.d4{opacity:.25}}
+@media(max-width:680px){.band{padding-block:60px 190px}.d1,.d2{opacity:.75}.d1{height:300px;width:190px;left:-50px}.d2{height:240px;right:-60px}}
